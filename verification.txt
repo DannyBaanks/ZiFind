@@ -1,0 +1,28 @@
+ZiFind v0.1 | Linux x86_64, SQLite 3.45.1, Zig 0.16.0 ReleaseSafe
+2026-12-29 CST | real HOME, private names omitted except the requested sample.
+First service start 23:40:40, state.scanned 1798609588 (23:46:28).
+Initial service log (before draining pending events):
+indexado 4655975 entradas, 146 omisiones
+Later status, before the CLI timing run:
+parcial | vigilancia parcial | último escaneo Unix 1798609588 | privado ~/.zifind fuera del índice
+entradas 4655987 | eventos perdidos (lotes) 0 | directorios sin watch 534976
+
+$ python3 bench.py "$HOME/Vídeos/naranja-en-la-niebla-4050.mp4" naranja-en-la-niebla-4050
+sha256 220f9a9f8fb7741224ccb2480878cf4066ed6a4cf71910fda0dc530420fcd1b0
+exact samples_ms [2.175, 2.058, 2.293, 1.629, 1.363, 1.292, 1.844, 1.424, 1.343, 1.339, 1.783, 1.914, 1.684, 1.962, 2.344, 1.713, 2.046, 2.252, 1.335, 2.442, 2.227, 1.743, 1.401, 1.907, 2.157, 1.659, 1.9, 1.675, 1.909, 1.584, 1.266, 2.054, 1.588, 2.554, 1.895, 2.272, 1.343, 1.862, 1.783, 1.879, 2.47, 1.73, 1.401, 1.957, 2.199, 3.166, 1.898, 2.249, 1.744, 1.944]
+exact median_ms 1.887 max_ms 3.166
+partial samples_ms [336.513, 343.837, 336.323, 328.457, 327.677]
+partial median_ms 336.323 max_ms 343.837
+exit 0
+
+$ python3 -u test.py ~/.local/bin/zifind
+ok: snapshot, hidden, duplicates, hard links, symlinks, FIFO, denied, exclusions, stale
+ok: live create, rename, write, delete, single writer
+ok: kernel IN_Q_OVERFLOW, recovered missing event, no ghost paths
+ok: periodic reconciliation
+ok: offline state
+ok: snapshot copied from a different HOME
+exit 0
+
+Scope: warm CLI including process startup and path validation for a known hit.
+NOT_DEMONSTRATED: cold cache, 10M entries, long-term operation, full live coverage.

@@ -1,0 +1,11 @@
+.zig-cache/
+zig-out/
+__pycache__/
+*.pyc
+.zifind/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+searches.jsonl
+.env
+.env.*
