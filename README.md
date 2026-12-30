@@ -7,6 +7,7 @@
   <p><sub>Linux · Zig 0.16.0 · SQLite · Interfaz de terminal con ncursesw</sub></p>
   <p>
     <a href="https://github.com/DannyBaanks/ZiFind/actions/workflows/test.yml"><img alt="Pruebas en Linux" src="https://img.shields.io/github/actions/workflow/status/DannyBaanks/ZiFind/test.yml?branch=main&amp;label=pruebas&amp;style=flat-square"></a>
+    <a href="LICENSE"><img alt="Licencia GPLv3 o posterior" src="https://img.shields.io/badge/Licencia-GPLv3%2B-3568B8?style=flat-square"></a>
     <img alt="Zig 0.16.0" src="https://img.shields.io/badge/Zig-0.16.0-F7A41D?style=flat-square">
     <img alt="Linux x86_64" src="https://img.shields.io/badge/Linux-x86__64-132532?style=flat-square">
     <img alt="Índice local" src="https://img.shields.io/badge/%C3%ADndice-local-42C6CE?style=flat-square">
@@ -187,6 +188,10 @@ Las [mediciones anteriores](verification.txt) corresponden a una versión previa
 Las consultas de la CLI y las que la TUI ejecuta tras una pausa se registran incluso sin coincidencias. El historial guarda hora UTC, usuario, origen, modo, texto y filtros. Si el registro falla, se bloquea la búsqueda.
 
 La sesión limita el uso de esta aplicación. Otros procesos de la misma cuenta pueden leer el índice, alterar el estado de la sesión o añadir líneas al historial. Un administrador con permisos suficientes puede retirar la protección de Linux. El descubrimiento de una ruta no concede acceso a su contenido.
+
+Copyright © 2026 DannyBaanks. ZiFind se distribuye bajo la [Licencia Pública General de GNU](LICENSE), versión 3 o cualquier versión posterior, a tu elección (`GPL-3.0-or-later`). Puedes redistribuirlo y modificarlo de acuerdo con sus términos. Se ofrece sin garantía.
+
+Los [componentes de terceros](THIRD_PARTY_NOTICES.md) conservan sus propias licencias.
 
 <div align="center">
   <a href="GUIA.md">Guía de uso</a> &middot; <a href="LICENSE">Licencia</a> &middot; <a href="THIRD_PARTY_NOTICES.md">Componentes de terceros</a> &middot; <a href="#zifind">Volver arriba</a>
